@@ -41,8 +41,6 @@ def test_count_knight_paths(n: int, m: int, expected: int) -> None:
 
 
 @pytest.mark.parametrize(("n", "m"), [(0, 1), (1, 0), (0, 0), (-1, 3), (3, -1)])
-def test_count_knight_paths_rejects_non_positive_dimensions(
-    n: int, m: int
-) -> None:
+def test_count_knight_paths_rejects_non_positive_dimensions(n: int, m: int) -> None:
     with pytest.raises(ValueError, match="positive integers"):
         count_knight_paths(n, m)
